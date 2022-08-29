@@ -1,27 +1,16 @@
 
 ## ESP32
 
-|  VS1053  |   Comment                                   |
-|----------|---------------------------------------------|
-| SCK      | SPI Serial Clock                            |
-| MISO     | SPI Master Input ← Slave Output             |
-| MOSI     | SPI Master Output → Slave Input             |
-| (X)CS    | SPI Chip Select/ Configured in Sketch       |
-| (X)DCS   | Data Chip Select: Configured in Sketch      |
-| DREQ     | Data Request: Configured in Sketch          |
-| XRST     | Hardware Reset Pin: low=reset               |
-| 5V       | Power Supply                                |
-| GND      | Ground                                      |
+|  VS1053  |   Comment                                   | ESP32  | ESP8266
+|----------|---------------------------------------------|------------------
+| SCK      | SPI Serial Clock                            | 18     |  D5
+| MISO     | SPI Master Input ← Slave Output             | 19     |  D6
+| MOSI     | SPI Master Output → Slave Input             | 23     |  D7
+| (X)CS    | SPI Chip Select/ Configured in Sketch       | 5      |  D1
+| (X)DCS   | Data Chip Select: Configured in Sketch      | _16_   |  _D0_
+| DREQ     | Data Request: Configured in Sketch          | _4_    |  _D3_
+| XRST     | Hardware Reset Pin: low=reset               | _15_   |  _RST_
+| 5V       | Power Supply                                | 5V     |  5V
+| GND      | Ground                                      | GND    |  GND
 
 
-| VS1053  | ESP8266 |  ESP32   |
-|------------------------------|
-|   SCK   |   D5    |   IO18   |
-|   MISO  |   D6    |   IO19   |
-|   MOSI  |   D7    |   IO23   |
-|   XRST  |   RST   |   EN     |
-|   CS    |   D1    |   IO5    |
-|   DCS   |   D0    |   IO16   |
-|   DREQ  |   D3    |   IO4    |
-|   5V    |   5V    |   5V     |
-|   GND   |   GND   |   GND    |
