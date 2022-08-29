@@ -7,5 +7,5 @@ This board is easy to use and I did not have any issues. The major drawback howe
 
 # VS1053
 
-I had plenty of issues with this board and in the beginning I did not get any sound at all - but suddenly it started to work...
+I had plenty of issues with this board and in the beginning I did not get any sound out of it - though the SPI was working properly  - but suddenly it started to work...
 ![vs1053](https://www.pschatzmann.ch/wp-content/uploads/2022/08/vs1053.jpg)
