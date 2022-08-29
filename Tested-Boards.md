@@ -3,7 +3,7 @@ I was mainly using some cheap chinese boards for my tests:
 # VS1003
 
 This board is easy to use and I did not have any issues. The major drawback however is that it uses only a VS1003:
-![vs1003](https://pschatzmann.github.io/arduino-vs1053/doc/vs1053.jpg)
+![vs1003](https://www.pschatzmann.ch/wp-content/uploads/2022/08/vs1003.jpeg)
 
 # VS1053
 
