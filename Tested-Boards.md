@@ -5,6 +5,8 @@ I was mainly using some cheap chinese boards for my tests:
 This board is easy to use and I did not have any issues. The major drawback however is that it uses only a VS1003:
 ![vs1003](https://www.pschatzmann.ch/wp-content/uploads/2022/08/vs1003.jpeg)
 
+Note that the pin marked as CS is standing for XCS !
+
 # VS1053
 
 I had plenty of issues with this board and in the beginning I did not get any sound out of it - though the SPI was working properly  - but suddenly it started to work. 
