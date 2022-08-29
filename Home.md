@@ -1,1 +1,1 @@
-Welcome to the arduino-vs1053 wiki!
+[Pinouts for different Processors](https://github.com/pschatzmann/arduino-vs1053/wiki/Pinouts-for-different-Processors)
