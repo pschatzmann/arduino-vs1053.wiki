@@ -14,6 +14,8 @@
 
 The setup is for for the Arduino SPI object. 
 The pins marked as Configured in Sketch are just proposals that can be changed in your sketch
+The RP2040 was using the implementation from Earl Phil Hower
+
 
 # Breakout Boards
 
