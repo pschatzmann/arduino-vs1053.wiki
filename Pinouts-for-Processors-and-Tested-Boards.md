@@ -36,7 +36,7 @@ I had plenty of issues with this board and in the beginning I did not get any so
 
 Note that the pin marked as CS is for the SD drive!
 
-## Alientec VS1053
+## Alientek VS1053
 
-![vs1053](https://www.pschatzmann.ch/wp-content/uploads/2022/08/alientek-vs1053.jpg)
+![vs1053](https://pschatzmann.github.io/arduino-vs1053/doc/alientek-vs1053.jpg)
 
