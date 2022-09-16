@@ -2,10 +2,10 @@
 
 |  VS1053  |   Comment                                   | ESP32  | ESP8266 | RP2040 |
 |----------|---------------------------------------------|--------|---------|--------|
-| SCK      | SPI Serial Clock                            | 18     |  D5     |  6     |
-| (MI)SO   | SPI Master Input ← Slave Output             | 19     |  D6     |  4     |
-| (MO)SI   | SPI Master Output → Slave Input             | 23     |  D7     |  7     |
-| (X)CS    | SPI Chip Select: Configured in Sketch       | _5_    |  _D1_   |  8     |
+| SCK      | SPI Serial Clock                            | 18     |  D5     |  18    |
+| (MI)SO   | SPI Master Input ← Slave Output             | 19     |  D6     |  16    |
+| (MO)SI   | SPI Master Output → Slave Input             | 23     |  D7     |  19    |
+| (X)CS    | SPI Chip Select: Configured in Sketch       | _5_    |  _D1_   |  17    |
 | (X)DCS   | Data Chip Select: Configured in Sketch      | _16_   |  _D0_   |  9     |
 | DREQ     | Data Request: Configured in Sketch          | _4_    |  _D3_   |  10    |
 | (X)RST   | Hardware Reset Pin: low=reset               | _15_   |  _RST_  |  11    |
