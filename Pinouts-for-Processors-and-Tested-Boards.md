@@ -38,5 +38,5 @@ Note that the pin marked as CS is for the SD drive!
 
 ## Alientek VS1053
 
-![vs1053](https://pschatzmann.github.io/arduino-vs1053/doc/alientek-vs1053.jpg)
+<img src="https://pschatzmann.github.io/arduino-vs1053/doc/alientek-vs1053.jpg" width="300" />
 
