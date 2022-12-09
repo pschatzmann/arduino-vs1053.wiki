@@ -32,7 +32,7 @@ Note that the pin marked as CS is standing for XCS !
 
 I had plenty of issues with this board and in the beginning I did not get any sound out of it - though the SPI was working properly  - but suddenly it started to work. 
 
-![vs1053](https://www.pschatzmann.ch/wp-content/uploads/2022/08/vs1053.jpg)
+<img src="https://www.pschatzmann.ch/wp-content/uploads/2022/08/vs1053.jpg" width="300" />
 
 Note that the pin marked as CS is for the SD drive!
 
