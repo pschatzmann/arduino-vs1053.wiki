@@ -45,4 +45,4 @@ Note that the pin marked as CS is for the SD drive!
 
 <img src="https://www.pschatzmann.ch/wp-content/uploads/2023/07/vs1051uno.jpg" width="300" />
 
-This board also contains an SD drive!
+This board is a shield for the Arduino UNO and also contains an SD drive!
