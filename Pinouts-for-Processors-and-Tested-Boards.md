@@ -41,3 +41,7 @@ Note that the pin marked as CS is for the SD drive!
 
 <img src="https://pschatzmann.github.io/arduino-vs1053/doc/alientek-vs1053.jpg" width="300" />
 
+## VS1053 MP3 Shield
+
+<img src="https://www.pschatzmann.ch/wp-content/uploads/2023/07/vs1051uno.jpg" width="300" />
+
