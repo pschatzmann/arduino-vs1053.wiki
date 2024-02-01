@@ -13,9 +13,9 @@
 | 5V       | Power Supply                                | 5V     |  5V     | VBUS   | 5V              | VIN 
 | GND      | Ground                                      | GND    |  GND    | GND    | G               | GND
 
-The setup is for for the Arduino SPI object. 
 The pins marked as Configured in Sketch are just proposals that can be changed in your sketch
-The RP2040 was using the implementation from Earl Phil Hower
+The setup is for for the Arduino __SPI__ object. 
+The RP2040 was using the implementation from Earl Phil Hower.
 
 
 # Breakout Boards
