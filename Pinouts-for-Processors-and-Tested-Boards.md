@@ -2,10 +2,10 @@
 
 |  VS1053  |   Comment                                   | ESP32  | ESP8266 | RP2040 | STM32 Blackpill | UNO R4
 |----------|---------------------------------------------|--------|---------|--------|-----------------|---------------
-| SCK      | SPI Serial Clock                            | 18     |  D5     |  D18    | PA_5            | D13
-| (MI)SO   | SPI Master Input ← Slave Output             | 19     |  D6     |  D16    | PA_6            | D12
-| (MO)SI   | SPI Master Output → Slave Input             | 23     |  D7     |  D19    | PA_7            | D11
-| (X)CS    | SPI Chip Select: Configured in Sketch       | _5_    |  _D1_   |  D17    | PA_1            | D6
+| SCK      | __SPI__ Serial Clock                            | 18     |  D5     |  D18    | PA_5            | D13
+| (MI)SO   | __SPI__ Master Input ← Slave Output             | 19     |  D6     |  D16    | PA_6            | D12
+| (MO)SI   | __SPI__ Master Output → Slave Input             | 23     |  D7     |  D19    | PA_7            | D11
+| (X)CS    | __SPI__ Chip Select: Configured in Sketch       | _5_    |  _D1_   |  D17    | PA_1            | D6
 | (X)DCS   | Data Chip Select: Configured in Sketch      | _16_   |  _D0_   |  D9     | PA_2            | D7 
 | DREQ     | Data Request: Configured in Sketch          | _4_    |  _D3_   |  D10    | PA_3            | D2 
 | (X)RST   | Hardware Reset Pin: low=reset               | _15_   |  _RST_  |  D11    | PA_4            | D8
